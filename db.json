@@ -1,0 +1,134 @@
+{
+  "vendors": [
+    {
+      "id": "1",
+      "name": "Maa Ke Haath Tiffins",
+      "area": "Dubai International Academic City",
+      "distance_km": 1.2,
+      "cuisine": [
+        "North Indian",
+        "Veg",
+        "Non-veg"
+      ],
+      "price_per_meal": 12,
+      "min_monthly_price": 350,
+      "rating": 4.6,
+      "reviews_count": 128,
+      "is_pure_veg": false,
+      "tags": [
+        "Home-cooked",
+        "Student favourite"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1604908554163-54770d52bb02?auto=format&w=900"
+    },
+    {
+      "id": "2",
+      "name": "Gujarati Ghar Ka Khana",
+      "area": "Al Nahda",
+      "distance_km": 5.5,
+      "cuisine": [
+        "Gujarati",
+        "Pure Veg"
+      ],
+      "price_per_meal": 14,
+      "min_monthly_price": 390,
+      "rating": 4.8,
+      "reviews_count": 96,
+      "is_pure_veg": true,
+      "tags": [
+        "Jain options",
+        "Oil-light"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1598511725006-6fc009dd2d97?auto=format&w=900"
+    },
+    {
+      "id": "3",
+      "name": "ProteinBox Tiffins",
+      "area": "Business Bay",
+      "distance_km": 7.3,
+      "cuisine": [
+        "High Protein",
+        "Healthy"
+      ],
+      "price_per_meal": 18,
+      "min_monthly_price": 480,
+      "rating": 4.4,
+      "reviews_count": 61,
+      "is_pure_veg": false,
+      "tags": [
+        "Gym-friendly",
+        "Low-carb"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&w=900"
+    }
+  ],
+  "plans": [
+    {
+      "id": "1",
+      "vendorId": 1,
+      "name": "Monthly Lunch (22 days)",
+      "meals_per_day": 1,
+      "price": 350,
+      "tagline": "Perfect for students with afternoon classes"
+    },
+    {
+      "id": "2",
+      "vendorId": 1,
+      "name": "Monthly Lunch + Dinner",
+      "meals_per_day": 2,
+      "price": 620,
+      "tagline": "No cooking, no tension – all day"
+    },
+    {
+      "id": "3",
+      "vendorId": 2,
+      "name": "Gujarati Monthly Thali",
+      "meals_per_day": 1,
+      "price": 390,
+      "tagline": "Pure veg comfort food"
+    },
+    {
+      "id": "4",
+      "vendorId": 3,
+      "name": "High-Protein Office Plan",
+      "meals_per_day": 1,
+      "price": 480,
+      "tagline": "Macros balanced for gym-goers"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "vendorId": 1,
+      "user_name": "Aman",
+      "rating": 5,
+      "comment": "Feels like home, roti is always soft!",
+      "created_at": "2025-10-01"
+    },
+    {
+      "id": "2",
+      "vendorId": 2,
+      "user_name": "Priya",
+      "rating": 4,
+      "comment": "Super light, doesn’t feel heavy during classes.",
+      "created_at": "2025-09-18"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "7c55",
+      "vendorId": "1",
+      "vendorName": "Maa Ke Haath Tiffins",
+      "planId": "2",
+      "planName": "Monthly Lunch + Dinner",
+      "planPrice": 620,
+      "mealsPerDay": 2,
+      "startDate": "2025-12-11",
+      "mealTime": "dinner",
+      "address": "weed",
+      "note": "wow",
+      "status": "active",
+      "created_at": "2025-11-30T18:10:00.904Z"
+    }
+  ]
+}
